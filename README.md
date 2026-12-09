@@ -62,46 +62,48 @@
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
-<a href="https://patterson-portfolio.vercel.app/">
-<img src="https://raw.githubusercontent.com/KevPatterson/Portfolio/main/src/assets/screenshot.png" width="100%" alt="Vista previa del portafolio web de Kevin Patterson" />
+<td width="50%" valign="top">
+<a href="https://github.com/KevPatterson/Portfolio">
+<img src="https://raw.githubusercontent.com/KevPatterson/Portfolio/main/src/assets/screenshot.png" width="100%" alt="Captura del portafolio web de Kevin Patterson" />
 </a>
-</td>
-<td width="42%" valign="middle">
 <h3><a href="https://github.com/KevPatterson/Portfolio">Portfolio</a></h3>
 <p>Portafolio adaptable para presentar experiencia, tecnologías y proyectos. Incluye soporte en español e inglés, animaciones y configuración de seguridad web.</p>
 <p><sub>React · TypeScript · Vite · Tailwind CSS</sub></p>
 <p><a href="https://patterson-portfolio.vercel.app/">Ver demostración</a></p>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/KevPatterson/WebSec-Framework">
+<img src="https://opengraph.githubassets.com/1/KevPatterson/WebSec-Framework" width="100%" alt="Vista previa pública del repositorio WebSec Framework" />
+</a>
+<h3><a href="https://github.com/KevPatterson/WebSec-Framework">WebSec Framework</a></h3>
+<p>Framework modular en Python para analizar aplicaciones web, validar hallazgos y organizar evidencia en informes técnicos. Integra herramientas externas de seguridad.</p>
+<p><sub>Python · AppSec · OWASP · Nmap · Nuclei</sub></p>
+<p><a href="https://github.com/KevPatterson/WebSec-Framework">Ver repositorio</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KevPatterson/newsearchdelta">
+<img src="https://opengraph.githubassets.com/1/KevPatterson/newsearchdelta" width="100%" alt="Vista previa pública del repositorio NewSearchDelta" />
+</a>
+<h3><a href="https://github.com/KevPatterson/newsearchdelta">NewSearchDelta</a></h3>
+<p>Proyecto de agregación y búsqueda de noticias, con filtros, fuentes RSS y herramientas para preparar boletines.</p>
+<p><sub>React · Vite · RSS · News APIs</sub></p>
+<p><a href="https://github.com/KevPatterson/newsearchdelta">Ver repositorio</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KevPatterson/Patitas">
+<img src="https://raw.githubusercontent.com/KevPatterson/Patitas/main/public/og-image.png" width="100%" alt="Imagen de presentación del proyecto Patitas" />
+</a>
+<h3><a href="https://github.com/KevPatterson/Patitas">Patitas</a></h3>
+<p>Plataforma comunitaria para reportar mascotas perdidas y encontradas, facilitar búsquedas y promover adopciones responsables.</p>
+<p><sub>React · TypeScript · Supabase · PostgreSQL</sub></p>
+<p><a href="https://patitass.vercel.app/">Ver demostración</a></p>
+</td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/KevPatterson/WebSec-Framework">WebSec Framework</a></h3>
-<p>Framework modular en Python para analizar aplicaciones web, validar hallazgos y organizar evidencia en informes técnicos. Integra herramientas externas de seguridad.</p>
-<p><sub>Python · AppSec · OWASP</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/KevPatterson/OSINT_Terminal_App">OSINT Terminal</a></h3>
-<p>Aplicación web para organizar consultas OSINT sobre nombres de usuario, dominios y direcciones IP, además de generar búsquedas avanzadas.</p>
-<p><sub>React · JavaScript · Vite · OSINT</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/KevPatterson/Patitas">Patitas</a></h3>
-<p>Plataforma comunitaria para reportar mascotas perdidas y encontradas, facilitar búsquedas y promover adopciones responsables.</p>
-<p><sub>React · TypeScript · Supabase</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/KevPatterson">Más proyectos</a></h3>
-<p>Explora el resto de mis repositorios públicos, experimentos, herramientas y proyectos en desarrollo.</p>
-<p><a href="https://github.com/KevPatterson?tab=repositories">Ver todos los repositorios</a></p>
-</td>
-</tr>
-</table>
+<sub>Las imágenes usan capturas o recursos de presentación disponibles en los repositorios. Para proyectos sin una captura de interfaz publicada, se muestra la vista previa pública del repositorio en GitHub.</sub>
 
 ## Stack técnico
 
