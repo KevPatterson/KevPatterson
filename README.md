@@ -63,8 +63,8 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/KevPatterson/Portfolio">
-<img src="https://raw.githubusercontent.com/KevPatterson/Portfolio/main/src/assets/screenshot.png" width="100%" alt="Captura del portafolio web de Kevin Patterson" />
+<a href="https://patterson-portfolio.vercel.app/">
+<img src="assets/projects/portfolio-playwright.jpg" width="100%" alt="Captura de Playwright del portafolio personal" />
 </a>
 <h3><a href="https://github.com/KevPatterson/Portfolio">Portfolio</a></h3>
 <p>Portafolio adaptable para presentar experiencia, tecnologías y proyectos. Incluye soporte en español e inglés, animaciones y configuración de seguridad web.</p>
@@ -84,16 +84,16 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/KevPatterson/newsearchdelta">
-<img src="https://opengraph.githubassets.com/1/KevPatterson/newsearchdelta" width="100%" alt="Vista previa pública del repositorio NewSearchDelta" />
+<img src="assets/projects/newsearchdelta-playwright.jpg" width="100%" alt="Captura con Playwright de la interfaz de NewSearchDelta" />
 </a>
 <h3><a href="https://github.com/KevPatterson/newsearchdelta">NewSearchDelta</a></h3>
-<p>Proyecto de agregación y búsqueda de noticias, con filtros, fuentes RSS y herramientas para preparar boletines.</p>
+<p>Agregador de noticias con búsqueda, filtros, fuentes RSS y herramientas para preparar boletines personalizados.</p>
 <p><sub>React · Vite · RSS · News APIs</sub></p>
 <p><a href="https://github.com/KevPatterson/newsearchdelta">Ver repositorio</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/KevPatterson/Patitas">
-<img src="https://raw.githubusercontent.com/KevPatterson/Patitas/main/public/og-image.png" width="100%" alt="Imagen de presentación del proyecto Patitas" />
+<a href="https://patitass.vercel.app/">
+<img src="assets/projects/patitas-playwright.jpg" width="100%" alt="Captura con Playwright de la plataforma Patitas" />
 </a>
 <h3><a href="https://github.com/KevPatterson/Patitas">Patitas</a></h3>
 <p>Plataforma comunitaria para reportar mascotas perdidas y encontradas, facilitar búsquedas y promover adopciones responsables.</p>
@@ -101,9 +101,31 @@
 <p><a href="https://patitass.vercel.app/">Ver demostración</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://clavisoft.onrender.com/">
+<img src="assets/projects/clavisoft-playwright.jpg" width="100%" alt="Captura con Playwright del sitio web de Clavisoft" />
+</a>
+<h3><a href="https://clavisoft.onrender.com/">Clavisoft</a></h3>
+<p>Plataforma de presencia digital para negocios y artistas: páginas autogestionables, catálogos, contacto por WhatsApp y Bazar Digital.</p>
+<p><sub>Next.js · React · TypeScript · Supabase</sub></p>
+<p><sub>Demo pública · Código privado</sub></p>
+<p><a href="https://clavisoft.onrender.com/">Visitar Clavisoft</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://encantshop.vercel.app/">
+<img src="assets/projects/encant-shop-playwright.jpg" width="100%" alt="Captura con Playwright del catálogo Encant Shop" />
+</a>
+<h3><a href="https://encantshop.vercel.app/">Encant Shop</a></h3>
+<p>Catálogo de accesorios y regalos personalizados con categorías, búsqueda, carrito y pedidos directos por WhatsApp, junto a un panel de administración.</p>
+<p><sub>React · TypeScript · Vite · Supabase</sub></p>
+<p><sub>Demo pública · Código privado</sub></p>
+<p><a href="https://encantshop.vercel.app/">Visitar Encant Shop</a></p>
+</td>
+</tr>
 </table>
 
-<sub>Las imágenes usan capturas o recursos de presentación disponibles en los repositorios. Para proyectos sin una captura de interfaz publicada, se muestra la vista previa pública del repositorio en GitHub.</sub>
+<sub>Las capturas de las demos se generaron con Playwright. Los proyectos privados se muestran mediante sus sitios públicos, sin exponer enlaces al código fuente.</sub>
 
 ## Stack técnico
 
