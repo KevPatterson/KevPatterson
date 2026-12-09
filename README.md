@@ -1,94 +1,178 @@
 <div align="center">
 
-# Kevin Reinaldo Patterson Forján
+<table width="100%">
+<tr>
+<td width="66%" valign="middle">
+<p><sub>PERFIL PROFESIONAL · DESARROLLO Y SEGURIDAD</sub></p>
 
-### Ingeniería en Ciberseguridad · Desarrollo de software
+<h1>Kevin Reinaldo Patterson Forján</h1>
 
-Construyo aplicaciones web y herramientas que combinan desarrollo, automatización y seguridad.
+<h2>Ingeniería en Ciberseguridad · Desarrollo de software</h2>
 
-[Portafolio personal](https://patterson-portfolio.vercel.app/) · [Todos mis repositorios](https://github.com/KevPatterson?tab=repositories) · [Mi perfil de GitHub](https://github.com/KevPatterson)
+<p>Ingeniero en ciberseguridad y desarrollador de software, interesado en crear aplicaciones útiles, automatizar procesos y construir soluciones teniendo en cuenta la seguridad desde el diseño.</p>
 
+<p><strong>● Desarrollo, investigación y aprendizaje continuo</strong></p>
+
+<p><a href="https://github.com/KevPatterson">GitHub</a> &nbsp;·&nbsp; <a href="https://patterson-portfolio.vercel.app/">Portafolio personal</a> &nbsp;·&nbsp; <a href="https://github.com/KevPatterson?tab=repositories">Repositorios</a></p>
+</td>
+<td width="34%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/130841385?v=4" width="180" alt="Avatar de Kevin Reinaldo Patterson Forján" />
+</td>
+</tr>
+</table>
 </div>
 
----
+## Áreas de trabajo
 
-## Sobre mí
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+<h3>🛡️ Ciberseguridad</h3>
+<p>Análisis de seguridad web, evaluación de vulnerabilidades, prácticas OWASP y herramientas de reconocimiento.</p>
+</td>
+<td width="33%" valign="top">
+<h3>💻 Desarrollo</h3>
+<p>Aplicaciones web, interfaces, lógica de servidor, API, integración de servicios y bases de datos.</p>
+</td>
+<td width="34%" valign="top">
+<h3>🔎 OSINT y automatización</h3>
+<p>Herramientas de fuentes abiertas, recopilación de información y automatización de tareas.</p>
+</td>
+</tr>
+</table>
 
-Soy ingeniero en ciberseguridad y desarrollador de software. Me interesa crear soluciones útiles y comprender cómo funcionan, cómo se integran y cómo pueden protegerse.
+## Actividad y estadísticas
 
-En mis proyectos trabajo principalmente con desarrollo web, análisis de seguridad de aplicaciones, automatización y herramientas de reconocimiento mediante fuentes abiertas (OSINT). Me gusta participar en todo el proceso: desde el diseño y la implementación hasta la documentación, las pruebas y la mejora continua.
-
-## Áreas de interés
-
-- **Ciberseguridad:** análisis de seguridad web, evaluación de vulnerabilidades y buenas prácticas basadas en OWASP.
-- **OSINT:** recopilación y organización de información procedente de fuentes abiertas.
-- **Desarrollo de software:** aplicaciones web, interfaces, lógica de servidor, API y bases de datos.
-- **Automatización:** herramientas y flujos de trabajo para reducir tareas manuales y mejorar procesos.
+<p align="center">
+<a href="https://github.com/KevPatterson">
+<img src="https://github-readme-stats.vercel.app/api?username=KevPatterson&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&locale=es&theme=github_dark" height="165" alt="Estadísticas públicas de GitHub" />
+</a>
+<a href="https://github.com/KevPatterson?tab=repositories">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KevPatterson&layout=compact&langs_count=8&hide_border=true&locale=es&theme=github_dark" height="165" alt="Lenguajes más utilizados en repositorios públicos" />
+</a>
+</p>
 
 ## Proyectos destacados
 
-### 🛡️ [WebSec Framework](https://github.com/KevPatterson/WebSec-Framework)
-
-Marco modular desarrollado en Python para apoyar el análisis de seguridad de aplicaciones web. Incluye módulos de evaluación, validación de hallazgos y generación de informes, además de integración con herramientas como Nmap, Nuclei, SQLMap y OWASP ZAP.
-
-**Tecnologías:** Python, Requests, BeautifulSoup, Flask y herramientas de seguridad web.
-
-### 🔎 [OSINT Terminal](https://github.com/KevPatterson/OSINT_Terminal_App)
-
-Aplicación web que reúne funciones de reconocimiento OSINT en una interfaz inspirada en una terminal. Permite organizar consultas sobre usuarios, dominios y direcciones IP, además de generar búsquedas avanzadas mediante Google Dorks.
-
-**Tecnologías:** React, JavaScript, Vite y Tailwind CSS.
-
-### 🐾 [Patitas](https://github.com/KevPatterson/Patitas)
-
-Plataforma comunitaria orientada a ayudar a encontrar mascotas perdidas, reportar animales encontrados y promover adopciones responsables. Incluye búsqueda y filtros, geolocalización, notificaciones en tiempo real y herramientas de moderación.
-
-**Tecnologías:** React, TypeScript, PostgreSQL y Supabase.
-
-### 💻 [Portfolio](https://github.com/KevPatterson/Portfolio)
-
-Portafolio web personal y plantilla adaptable para presentar experiencia, tecnologías y proyectos. Incorpora contenido en español e inglés, animaciones, diseño adaptable y medidas de seguridad para la web.
-
-**Tecnologías:** React, TypeScript, Vite, Tailwind CSS, Framer Motion e i18next.
-
-[Ver el portafolio en línea](https://patterson-portfolio.vercel.app/)
-
-### 🍳 [Cocina con Nosotros](https://github.com/KevPatterson/Cocina-Con-Nosotros)
-
-Aplicación de gestión de recetas con registro y autenticación de usuarios, roles, publicación y moderación de contenido, comentarios, valoraciones y búsquedas.
-
-**Tecnologías:** Python, Django y PostgreSQL.
-
-### 💬 [Chat App](https://github.com/KevPatterson/Chat-app)
-
-Aplicación de conversación en tiempo real con indicadores de conexión y escritura. El proyecto incorpora validación y saneamiento de entradas, limitación de solicitudes y controles para mejorar la seguridad del servidor.
-
-**Tecnologías:** Node.js, Express, Socket.IO, HTML, CSS y JavaScript.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/KevPatterson/WebSec-Framework">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KevPatterson&repo=WebSec-Framework&hide_border=true&locale=es&theme=github_dark" width="100%" alt="Tarjeta del proyecto WebSec Framework" />
+</a>
+</p>
+<h3>🛡️ WebSec Framework</h3>
+<p>Marco modular en Python para apoyar el análisis de seguridad de aplicaciones web. Incluye módulos de evaluación, validación de hallazgos e informes, con integración de Nmap, Nuclei, SQLMap y OWASP ZAP.</p>
+</td>
+<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/KevPatterson/OSINT_Terminal_App">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KevPatterson&repo=OSINT_Terminal_App&hide_border=true&locale=es&theme=github_dark" width="100%" alt="Tarjeta del proyecto OSINT Terminal" />
+</a>
+</p>
+<h3>🔎 OSINT Terminal</h3>
+<p>Aplicación web que reúne funciones de reconocimiento OSINT en una interfaz inspirada en una terminal. Permite organizar consultas sobre usuarios, dominios y direcciones IP, además de generar búsquedas avanzadas.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/KevPatterson/Patitas">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KevPatterson&repo=Patitas&hide_border=true&locale=es&theme=github_dark" width="100%" alt="Tarjeta del proyecto Patitas" />
+</a>
+</p>
+<h3>🐾 Patitas</h3>
+<p>Plataforma comunitaria para ayudar a encontrar mascotas perdidas, reportar animales encontrados y promover adopciones responsables. Incluye búsqueda, geolocalización, notificaciones y moderación.</p>
+</td>
+<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/KevPatterson/Portfolio">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KevPatterson&repo=Portfolio&hide_border=true&locale=es&theme=github_dark" width="100%" alt="Tarjeta del proyecto Portfolio" />
+</a>
+</p>
+<h3>💻 Portfolio</h3>
+<p>Plantilla de portafolio web adaptable para presentar experiencia, tecnologías y proyectos. Incorpora contenido en español e inglés, animaciones y medidas de seguridad web.</p>
+<p><a href="https://patterson-portfolio.vercel.app/">Ver portafolio en línea</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/KevPatterson/Cocina-Con-Nosotros">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KevPatterson&repo=Cocina-Con-Nosotros&hide_border=true&locale=es&theme=github_dark" width="100%" alt="Tarjeta del proyecto Cocina con Nosotros" />
+</a>
+</p>
+<h3>🍳 Cocina con Nosotros</h3>
+<p>Aplicación de gestión de recetas con registro y autenticación, roles de usuario, publicación y moderación de contenido, comentarios, valoraciones y búsquedas.</p>
+</td>
+<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/KevPatterson/Chat-app">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KevPatterson&repo=Chat-app&hide_border=true&locale=es&theme=github_dark" width="100%" alt="Tarjeta del proyecto Chat App" />
+</a>
+</p>
+<h3>💬 Chat App</h3>
+<p>Aplicación de conversación en tiempo real con indicadores de conexión y escritura. Incorpora validación y saneamiento de entradas, limitación de solicitudes y controles de seguridad del servidor.</p>
+</td>
+</tr>
+</table>
 
 ## Tecnologías y herramientas
 
-**Lenguajes:** JavaScript, TypeScript, Python y SQL.
+<p align="center">
+<img src="https://skillicons.dev/icons?i=javascript,typescript,python,react,nextjs,vite,tailwind,nodejs,express,django,flask,postgres,supabase,git,github,linux&perline=8" alt="Iconos de tecnologías y herramientas utilizadas" />
+</p>
 
-**Desarrollo web:** React, Next.js, Vite y Tailwind CSS.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Lenguajes y desarrollo web</h3>
+<p>JavaScript · TypeScript · Python · SQL</p>
+<p>React · Next.js · Vite · Tailwind CSS</p>
+</td>
+<td width="50%" valign="top">
+<h3>Backend y datos</h3>
+<p>Node.js · Express · Django · Flask</p>
+<p>PostgreSQL · Supabase</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Ciberseguridad</h3>
+<p>OWASP · Nmap · Nuclei · SQLMap · OWASP ZAP</p>
+</td>
+<td width="50%" valign="top">
+<h3>Herramientas de trabajo</h3>
+<p>Git · GitHub · Linux</p>
+</td>
+</tr>
+</table>
 
-**Backend y datos:** Node.js, Express, Django, Flask, PostgreSQL y Supabase.
+<p><sub>Las tecnologías mencionadas corresponden a herramientas utilizadas en mis repositorios. Su presencia no implica el mismo nivel de experiencia en todas ellas; cada proyecto utiliza las que requiere su arquitectura.</sub></p>
 
-**Ciberseguridad y reconocimiento:** OWASP, Nmap, Nuclei, SQLMap, OWASP ZAP y técnicas OSINT.
+## Actividad en GitHub
 
-Estas tecnologías corresponden a herramientas utilizadas en mis repositorios; la combinación depende de las necesidades de cada proyecto.
+<p align="center">
+<a href="https://github.com/KevPatterson">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KevPatterson&bg_color=0d1117&color=79c0ff&line=2f81f7&point=ffffff&area=true&hide_border=true&custom_title=Actividad%20p%C3%BAblica%20en%20GitHub" width="100%" alt="Gráfico de actividad pública en GitHub" />
+</a>
+</p>
 
-## Explora más
+<hr />
 
-En mi perfil también encontrarás proyectos académicos, ejercicios prácticos y prototipos relacionados con bases de datos, programación y desarrollo de aplicaciones.
+<table width="100%">
+<tr>
+<td width="65%" valign="middle">
+<h2>Sigamos construyendo</h2>
+<p>Me interesa aprender, compartir conocimiento y desarrollar soluciones que aporten valor mediante la tecnología.</p>
+</td>
+<td width="35%" valign="middle" align="right">
+<p><a href="https://github.com/KevPatterson">GitHub</a></p>
+<p><a href="https://patterson-portfolio.vercel.app/">Portafolio personal</a></p>
+<p><a href="https://github.com/KevPatterson?tab=repositories">Todos los proyectos</a></p>
+</td>
+</tr>
+</table>
 
-[Explorar todos los repositorios públicos →](https://github.com/KevPatterson?tab=repositories)
-
----
-
-<div align="center">
-
-Gracias por visitar mi perfil.
-
-[GitHub](https://github.com/KevPatterson) · [Portafolio](https://patterson-portfolio.vercel.app/)
-
-</div>
+<p align="center"><sub>Kevin Reinaldo Patterson Forján · Hecho con dedicación y curiosidad por la tecnología.</sub></p>
