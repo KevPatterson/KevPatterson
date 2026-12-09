@@ -1,115 +1,94 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · kevpatterson</sub></p>
-<h1>Kevin Reinaldo Patterson Forján</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Ing. en Ciberseguridad | Pentester &amp; Full-Stack Developer
-apasionado por la seguridad, la automatización y el hacking ético.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in La Habana, Cuba · Building at UCI</sub></p>
-<p><a href="https://github.com/kevpatterson">GitHub</a> &nbsp;·&nbsp; <a href="https://patterson-portfolio.vercel.app/">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/130841385?u=654f1a925c0af2e9aae702f760536b188702856a&amp;v=4" width="180" alt="Kevin Reinaldo Patterson Forján GitHub avatar" />
-</td>
-</tr>
-</table>
+# Kevin Reinaldo Patterson Forján
+
+### Ingeniería en Ciberseguridad · Desarrollo de software
+
+Construyo aplicaciones web y herramientas que combinan desarrollo, automatización y seguridad.
+
+[Portafolio personal](https://patterson-portfolio.vercel.app/) · [Todos mis repositorios](https://github.com/KevPatterson?tab=repositories) · [Mi perfil de GitHub](https://github.com/KevPatterson)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · TypeScript · Jupyter Notebook</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>31 repositories · 16 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>3,054 contributions · 130 active days</p></td>
-</tr>
-</table>
+## Sobre mí
 
-<p><sub>Ing. en Ciberseguridad | Pentester &amp; Full-Stack Developer
-apasionado por la seguridad, la automatización y el hacking ético.</sub></p>
+Soy ingeniero en ciberseguridad y desarrollador de software. Me interesa crear soluciones útiles y comprender cómo funcionan, cómo se integran y cómo pueden protegerse.
 
-<h2>Proof at a glance</h2>
+En mis proyectos trabajo principalmente con desarrollo web, análisis de seguridad de aplicaciones, automatización y herramientas de reconocimiento mediante fuentes abiertas (OSINT). Me gusta participar en todo el proceso: desde el diseño y la implementación hasta la documentación, las pruebas y la mejora continua.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>31</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>16</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>3,054</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+## Áreas de interés
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kevpatterson"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Kevin Reinaldo Patterson Forján GitHub proof metrics" />
-</picture></a>
-</p>
+- **Ciberseguridad:** análisis de seguridad web, evaluación de vulnerabilidades y buenas prácticas basadas en OWASP.
+- **OSINT:** recopilación y organización de información procedente de fuentes abiertas.
+- **Desarrollo de software:** aplicaciones web, interfaces, lógica de servidor, API y bases de datos.
+- **Automatización:** herramientas y flujos de trabajo para reducir tareas manuales y mejorar procesos.
 
-<h2>Selected work</h2>
+## Proyectos destacados
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&repos=kevpatterson%2FPortfolio&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&repos=kevpatterson%2FPortfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="Kevin Reinaldo Patterson Forján selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/KevPatterson/Portfolio">Portfolio</a></h3>
-<p>My Portfolio</p>
-<p><sub>TypeScript · ⭐ 2 · 🍴 0</sub></p>
-<p><a href="https://github.com/KevPatterson/Portfolio">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+### 🛡️ [WebSec Framework](https://github.com/KevPatterson/WebSec-Framework)
 
-<table width="100%">
-<tr>
+Marco modular desarrollado en Python para apoyar el análisis de seguridad de aplicaciones web. Incluye módulos de evaluación, validación de hallazgos y generación de informes, además de integración con herramientas como Nmap, Nuclei, SQLMap y OWASP ZAP.
 
-</tr>
-</table>
+**Tecnologías:** Python, Requests, BeautifulSoup, Flask y herramientas de seguridad web.
 
-<h2>Technical toolkit</h2>
+### 🔎 [OSINT Terminal](https://github.com/KevPatterson/OSINT_Terminal_App)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Kevin Reinaldo Patterson Forján technology stack" />
-</picture>
-</p>
+Aplicación web que reúne funciones de reconocimiento OSINT en una interfaz inspirada en una terminal. Permite organizar consultas sobre usuarios, dominios y direcciones IP, además de generar búsquedas avanzadas mediante Google Dorks.
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>65% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>11% of public code</sub></td>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>4% of public code</sub></td>
-</tr>
-</table>
+**Tecnologías:** React, JavaScript, Vite y Tailwind CSS.
 
-<h2>Consistency signal</h2>
+### 🐾 [Patitas](https://github.com/KevPatterson/Patitas)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kevpatterson&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130841385%3Fu%3D654f1a925c0af2e9aae702f760536b188702856a%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Kevin Reinaldo Patterson Forján contribution activity" />
-</picture>
-</p>
+Plataforma comunitaria orientada a ayudar a encontrar mascotas perdidas, reportar animales encontrados y promover adopciones responsables. Incluye búsqueda y filtros, geolocalización, notificaciones en tiempo real y herramientas de moderación.
 
-<hr />
+**Tecnologías:** React, TypeScript, PostgreSQL y Supabase.
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/kevpatterson">GitHub</a><br /><a href="https://patterson-portfolio.vercel.app/">Website</a></td>
-</tr>
-</table>
+### 💻 [Portfolio](https://github.com/KevPatterson/Portfolio)
 
-<p align="center"><sub>Kevin Reinaldo Patterson Forján · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kevpatterson">GitSkins</a></sub></p>
+Portafolio web personal y plantilla adaptable para presentar experiencia, tecnologías y proyectos. Incorpora contenido en español e inglés, animaciones, diseño adaptable y medidas de seguridad para la web.
+
+**Tecnologías:** React, TypeScript, Vite, Tailwind CSS, Framer Motion e i18next.
+
+[Ver el portafolio en línea](https://patterson-portfolio.vercel.app/)
+
+### 🍳 [Cocina con Nosotros](https://github.com/KevPatterson/Cocina-Con-Nosotros)
+
+Aplicación de gestión de recetas con registro y autenticación de usuarios, roles, publicación y moderación de contenido, comentarios, valoraciones y búsquedas.
+
+**Tecnologías:** Python, Django y PostgreSQL.
+
+### 💬 [Chat App](https://github.com/KevPatterson/Chat-app)
+
+Aplicación de conversación en tiempo real con indicadores de conexión y escritura. El proyecto incorpora validación y saneamiento de entradas, limitación de solicitudes y controles para mejorar la seguridad del servidor.
+
+**Tecnologías:** Node.js, Express, Socket.IO, HTML, CSS y JavaScript.
+
+## Tecnologías y herramientas
+
+**Lenguajes:** JavaScript, TypeScript, Python y SQL.
+
+**Desarrollo web:** React, Next.js, Vite y Tailwind CSS.
+
+**Backend y datos:** Node.js, Express, Django, Flask, PostgreSQL y Supabase.
+
+**Ciberseguridad y reconocimiento:** OWASP, Nmap, Nuclei, SQLMap, OWASP ZAP y técnicas OSINT.
+
+Estas tecnologías corresponden a herramientas utilizadas en mis repositorios; la combinación depende de las necesidades de cada proyecto.
+
+## Explora más
+
+En mi perfil también encontrarás proyectos académicos, ejercicios prácticos y prototipos relacionados con bases de datos, programación y desarrollo de aplicaciones.
+
+[Explorar todos los repositorios públicos →](https://github.com/KevPatterson?tab=repositories)
+
+---
+
+<div align="center">
+
+Gracias por visitar mi perfil.
+
+[GitHub](https://github.com/KevPatterson) · [Portafolio](https://patterson-portfolio.vercel.app/)
+
+</div>
