@@ -178,8 +178,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=light&amp;v=kev-profile-stack-3" />
-  <img src="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=dark&amp;v=kev-profile-stack-3" width="100%" alt="Tecnologías detectadas en los repositorios públicos" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=light&amp;v=kev-profile-stack-4" />
+  <img src="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=dark&amp;v=kev-profile-stack-4" width="100%" alt="Tecnologías detectadas en los repositorios públicos" />
 </picture>
 </p>
 
