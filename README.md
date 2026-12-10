@@ -177,11 +177,10 @@
 ## Lenguajes y stack tecnológico
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=light&amp;v=kev-profile-stack-4" />
-  <img src="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=dark&amp;v=kev-profile-stack-4" width="100%" alt="Tecnologías detectadas en los repositorios públicos" />
-</picture>
+<img src="assets/language-stack.svg" width="100%" alt="Language Stack: distribución de lenguajes calculada a partir de 61 repositorios propios, públicos y privados" />
 </p>
+
+<p align="center"><sub>Porcentajes calculados sobre el tamaño de los archivos fuente reconocidos por extensión en 61 repositorios propios (públicos y privados), revisados el 10 de diciembre de 2026. Se excluyeron dependencias, builds, carpetas de terceros y archivos minificados; las cifras son una estimación por extensión y pueden diferir de GitHub Linguist.</sub></p>
 
 <table width="100%">
 <tr>
