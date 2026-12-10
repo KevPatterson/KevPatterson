@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="440" viewBox="0 0 1080 440" role="img" aria-labelledby="title desc">
+  <title id="title">Language Stack — KevPatterson</title>
+  <desc id="desc">Distribución de lenguajes en 61 repositorios propios públicos y privados. TypeScript 48%, JavaScript 19%, Python 8%, HTML 8%, Jupyter Notebook 7%, CSS 5% y SQL 5%.</desc>
+  <defs>
+    <linearGradient id="outer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111d2a"/>
+      <stop offset=".52" stop-color="#10201e"/>
+      <stop offset="1" stop-color="#10192b"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#101722"/>
+      <stop offset=".56" stop-color="#0e1719"/>
+      <stop offset="1" stop-color="#0c1c1d"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="22%" cy="8%" r="62%">
+      <stop offset="0" stop-color="#3478bc" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#3478bc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="78%" cy="100%" r="54%">
+      <stop offset="0" stop-color="#6943a0" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#6943a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#30383e"/>
+      <stop offset="1" stop-color="#2a3237"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="1064" height="424" rx="24" fill="url(#outer)" stroke="#3475a8" stroke-width="1.2"/>
+  <rect x="8" y="8" width="1064" height="424" rx="24" fill="url(#blueGlow)"/>
+  <rect x="8" y="8" width="1064" height="424" rx="24" fill="url(#purpleGlow)"/>
+  <rect x="42" y="38" width="990" height="370" rx="24" fill="url(#panel)" stroke="#326b9c" stroke-width="1.2"/>
+
+  <text x="66" y="82" fill="#f2f5f8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing=".1">Language Stack</text>
+  <text x="68" y="109" fill="#8e9eae" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.15">Repository-weighted technologies</text>
+  <text x="948" y="81" fill="#42a0ff" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700">&gt; stack.scan</text>
+
+  <!-- TypeScript: 47.88% -->
+  <circle cx="74" cy="146" r="6.5" fill="#4b91d4"/>
+  <text x="96" y="151" fill="#e8edf3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="750">TypeScript</text>
+  <text x="383" y="151" fill="#4b91d4" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">48%</text>
+  <rect x="413" y="140" width="574" height="12" rx="6" fill="url(#track)"/>
+  <rect x="413" y="140" width="275.0" height="12" rx="6" fill="#4b91d4"/>
+
+  <!-- JavaScript: 19.29% -->
+  <circle cx="74" cy="183" r="6.5" fill="#f0dc52"/>
+  <text x="96" y="188" fill="#e8edf3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="750">JavaScript</text>
+  <text x="383" y="188" fill="#f0dc52" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">19%</text>
+  <rect x="413" y="177" width="574" height="12" rx="6" fill="url(#track)"/>
+  <rect x="413" y="177" width="110.7" height="12" rx="6" fill="#f0dc52"/>
+
+  <!-- Python: 7.81% -->
+  <circle cx="74" cy="220" r="6.5" fill="#f27b32"/>
+  <text x="96" y="225" fill="#e8edf3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="750">Python</text>
+  <text x="383" y="225" fill="#f27b32" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">8%</text>
+  <rect x="413" y="214" width="574" height="12" rx="6" fill="url(#track)"/>
+  <rect x="413" y="214" width="44.8" height="12" rx="6" fill="#f27b32"/>
+
+  <!-- HTML: 7.67% -->
+  <circle cx="74" cy="257" r="6.5" fill="#e85b43"/>
+  <text x="96" y="262" fill="#e8edf3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="750">HTML</text>
+  <text x="383" y="262" fill="#e85b43" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">8%</text>
+  <rect x="413" y="251" width="574" height="12" rx="6" fill="url(#track)"/>
+  <rect x="413" y="251" width="44.0" height="12" rx="6" fill="#e85b43"/>
+
+  <!-- Jupyter Notebook: 7.08% -->
+  <circle cx="74" cy="294" r="6.5" fill="#9a5acb"/>
+  <text x="96" y="299" fill="#e8edf3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="750">Jupyter Notebook</text>
+  <text x="383" y="299" fill="#9a5acb" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">7%</text>
+  <rect x="413" y="288" width="574" height="12" rx="6" fill="url(#track)"/>
+  <rect x="413" y="288" width="40.6" height="12" rx="6" fill="#9a5acb"/>
+
+  <!-- CSS: 5.00% -->
+  <circle cx="74" cy="331" r="6.5" fill="#8c62bd"/>
+  <text x="96" y="336" fill="#e8edf3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="750">CSS</text>
+  <text x="383" y="336" fill="#8c62bd" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">5%</text>
+  <rect x="413" y="325" width="574" height="12" rx="6" fill="url(#track)"/>
+  <rect x="413" y="325" width="28.7" height="12" rx="6" fill="#8c62bd"/>
+
+  <!-- SQL: 4.70% -->
+  <circle cx="74" cy="368" r="6.5" fill="#c58b42"/>
+  <text x="96" y="373" fill="#e8edf3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="750">SQL</text>
+  <text x="383" y="373" fill="#c58b42" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">5%</text>
+  <rect x="413" y="362" width="574" height="12" rx="6" fill="url(#track)"/>
+  <rect x="413" y="362" width="27.0" height="12" rx="6" fill="#c58b42"/>
+
+  <text x="1009" y="426" text-anchor="end" fill="#57718a" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing=".45">61 REPOSITORIES · PUBLIC + PRIVATE</text>
+</svg>
