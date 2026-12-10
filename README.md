@@ -125,9 +125,6 @@
 </tr>
 
 <tr>
-<td colspan="2">
-<table width="100%">
-<tr>
 <td width="44%" valign="top">
 <a href="https://micuadre.vercel.app/">
 <img src="assets/projects/cuadrecaja-playwright.jpg" width="100%" alt="Captura con Playwright de la aplicación CuadreCaja" />
@@ -136,12 +133,9 @@
 <td width="56%" valign="middle">
 <h3><a href="https://micuadre.vercel.app/">CuadreCaja</a></h3>
 <p>Aplicación web progresiva para el cuadre diario de caja en pequeños negocios cubanos. Gestiona inventario, ingresos, gastos, arqueo físico, diferencias y el historial de turnos; permite exportar reportes CSV y PDF.</p>
-<p><sub>Next.js · React · TypeScript · PWA · IndexedDB / almacenamiento local</sub></p>
+<p><sub>Next.js · React · TypeScript · PWA · localStorage · Service Worker</sub></p>
 <p><sub>Demo pública · Código privado</sub></p>
 <p><a href="https://micuadre.vercel.app/">Visitar CuadreCaja</a></p>
-</td>
-</tr>
-</table>
 </td>
 </tr>
 </table>
