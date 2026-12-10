@@ -147,22 +147,32 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <h3>#32 · Cuba</h3>
 <p><strong>Top GitHub Committers in Cuba</strong></p>
 <p>565 commits registrados por Committers.app. Datos actualizados el 9 de diciembre de 2026.</p>
 <p><a href="https://committers.app/cuba">Ver ranking en Committers.app</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
 <h3>#48 · Cuba</h3>
 <p><strong>Top GitHub Users by Public Contributions</strong></p>
 <p>362 contribuciones públicas en la instantánea de GayanVoice del 22 de agosto de 2026.</p>
 <p><a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/cuba.md">Ver ranking en GitHub</a></p>
 </td>
+<td width="33%" valign="top">
+<h3>#175 · Cuba</h3>
+<p><strong>Most Active GitHub Users in Cuba</strong></p>
+<p>584 contribuciones públicas y privadas durante el último año, en el listado generado el 24 de octubre de 2026.</p>
+<p><a href="https://committers.top/cuba_private">Consultar ranking</a></p>
+</td>
 </tr>
 </table>
 
-<sub>Las posiciones y cifras corresponden a cortes distintos y a métricas diferentes (commits frente a contribuciones públicas); no son comparables directamente. Cada ranking se actualiza de forma independiente.</sub>
+<sub>Las posiciones y cifras corresponden a cortes distintos y a métricas diferentes (commits, contribuciones públicas y contribuciones públicas/privadas); no son comparables directamente. Cada ranking se actualiza de forma independiente.</sub>
+
+## Contribuciones a proyectos open source
+
+- **LiveBridge — soporte en español:** propuse incorporar el idioma español a la aplicación. El mantenedor confirmó que la solicitud fue añadida en el [issue #98](https://github.com/appsfolder/livebridge/issues/98) (octubre de 2026).
 
 ## Stack técnico
 
