@@ -174,26 +174,49 @@
 
 - **LiveBridge — soporte en español:** propuse incorporar el idioma español a la aplicación. El mantenedor confirmó que la solicitud fue añadida en el [issue #98](https://github.com/appsfolder/livebridge/issues/98) (octubre de 2026).
 
-## Stack técnico
+## Lenguajes y stack tecnológico
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=light&amp;v=kev-profile-stack-2" />
-  <img src="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=dark&amp;v=kev-profile-stack-2" width="100%" alt="Tecnologías detectadas en los repositorios públicos" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=light&amp;v=kev-profile-stack-3" />
+  <img src="https://www.gitskins.com/api/section/stack?username=KevPatterson&amp;theme=github-dark&amp;style=aura&amp;mode=dark&amp;v=kev-profile-stack-3" width="100%" alt="Tecnologías detectadas en los repositorios públicos" />
 </picture>
 </p>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3>Desarrollo</h3>
-<p>JavaScript · TypeScript · Python · SQL</p>
-<p>React · Next.js · Vite · Node.js · Tailwind CSS</p>
+<h3>Lenguajes</h3>
+<p>TypeScript · JavaScript · Python · SQL</p>
+<p>HTML5 · CSS3</p>
 </td>
 <td width="50%" valign="top">
-<h3>Backend y seguridad</h3>
-<p>PostgreSQL · Supabase · APIs REST</p>
+<h3>Frontend</h3>
+<p>React · Next.js · Vite · Tailwind CSS</p>
+<p>React Router · Framer Motion · Zod</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Backend y datos</h3>
+<p>Node.js · Python · PostgreSQL · Supabase</p>
+<p>APIs REST · Vercel Functions · Cloudflare API</p>
+</td>
+<td width="50%" valign="top">
+<h3>Ciberseguridad</h3>
 <p>OWASP · Nmap · Nuclei · SQLMap · OWASP ZAP</p>
+<p>Cloudflare WAF · Turnstile · seguridad web</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Testing y calidad</h3>
+<p>Playwright · Vitest · ESLint · Prettier</p>
+</td>
+<td width="50%" valign="top">
+<h3>Infraestructura y herramientas</h3>
+<p>Git · Vercel · Render · Cloudflare</p>
+<p>PWA · Service Workers · aplicaciones offline</p>
 </td>
 </tr>
 </table>
