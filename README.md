@@ -123,9 +123,52 @@
 <p><a href="https://encantshop.vercel.app/">Visitar Encant Shop</a></p>
 </td>
 </tr>
+
+<tr>
+<td colspan="2">
+<table width="100%">
+<tr>
+<td width="44%" valign="top">
+<a href="https://micuadre.vercel.app/">
+<img src="assets/projects/cuadrecaja-playwright.jpg" width="100%" alt="Captura con Playwright de la aplicación CuadreCaja" />
+</a>
+</td>
+<td width="56%" valign="middle">
+<h3><a href="https://micuadre.vercel.app/">CuadreCaja</a></h3>
+<p>Aplicación web progresiva para el cuadre diario de caja en pequeños negocios cubanos. Gestiona inventario, ingresos, gastos, arqueo físico, diferencias y el historial de turnos; permite exportar reportes CSV y PDF.</p>
+<p><sub>Next.js · React · TypeScript · PWA · IndexedDB / almacenamiento local</sub></p>
+<p><sub>Demo pública · Código privado</sub></p>
+<p><a href="https://micuadre.vercel.app/">Visitar CuadreCaja</a></p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
 </table>
 
 <sub>Las capturas de las demos se generaron con Playwright. Los proyectos privados se muestran mediante sus sitios públicos, sin exponer enlaces al código fuente.</sub>
+
+
+## Reconocimientos en la comunidad GitHub
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>#32 · Cuba</h3>
+<p><strong>Top GitHub Committers in Cuba</strong></p>
+<p>565 commits registrados por Committers.app. Datos actualizados el 9 de diciembre de 2026.</p>
+<p><a href="https://committers.app/cuba">Ver ranking en Committers.app</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>#48 · Cuba</h3>
+<p><strong>Top GitHub Users by Public Contributions</strong></p>
+<p>362 contribuciones públicas en la instantánea de GayanVoice del 22 de agosto de 2026.</p>
+<p><a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/cuba.md">Ver ranking en GitHub</a></p>
+</td>
+</tr>
+</table>
+
+<sub>Las posiciones y cifras corresponden a cortes distintos y a métricas diferentes (commits frente a contribuciones públicas); no son comparables directamente. Cada ranking se actualiza de forma independiente.</sub>
 
 ## Stack técnico
 
